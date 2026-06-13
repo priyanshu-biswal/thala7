@@ -1,0 +1,162 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#fff;
+    max-width:1400px;
+    margin:auto;
+    padding:40px;
+}
+
+/* Main Layout */
+
+.checkout{
+    display:grid;
+    grid-template-columns:65% 35%;
+    gap:80px;
+}
+
+/* Left Section */
+
+.checkout-left h1{
+    font-size:52px;
+    margin-bottom:20px;
+    color:#222;
+}
+
+.checkout-left h3{
+    margin-bottom:25px;
+    color:#666;
+    font-weight:500;
+}
+
+.payment{
+    display:flex;
+    gap:15px;
+    margin-bottom:35px;
+}
+
+.payment button{
+    padding:12px 22px;
+    border:1px solid #ddd;
+    background:white;
+    border-radius:10px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.payment button:hover{
+    border-color:#2f80ed;
+    color:#2f80ed;
+}
+
+.checkout-left label{
+    display:block;
+    margin:18px 0 8px;
+    font-weight:600;
+    color:#333;
+}
+
+.checkout-left input{
+    width:100%;
+    padding:14px;
+    border:1px solid #ddd;
+    border-radius:8px;
+    outline:none;
+}
+
+.checkout-left input:focus{
+    border-color:#2f80ed;
+}
+
+.row{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+}
+
+/* Right Section */
+
+.right{
+    padding-top:80px;
+}
+
+.right h2{
+    margin-bottom:25px;
+    font-size:30px;
+}
+
+.coupon-box{
+    display:flex;
+    gap:10px;
+    margin-bottom:30px;
+}
+
+.coupon-box input{
+    flex:1;
+    padding:12px;
+    border:1px solid #ddd;
+    border-radius:8px;
+}
+
+.apply-btn{
+    padding:12px 18px;
+    border:none;
+    border-radius:8px;
+    background:#2f80ed;
+    color:white;
+    cursor:pointer;
+}
+
+.summary-row{
+    display:flex;
+    justify-content:space-between;
+    margin:18px 0;
+    color:#666;
+}
+
+.total-row{
+    display:flex;
+    justify-content:space-between;
+    margin-top:20px;
+    font-size:28px;
+    font-weight:bold;
+    color:#111;
+}
+
+hr{
+    border:none;
+    border-top:1px solid #ddd;
+    margin:20px 0;
+}
+
+.pay{
+    width:100%;
+    margin-top:30px;
+    padding:18px;
+    border:none;
+    border-radius:15px;
+    background:#e89a42;
+    color:white;
+    font-size:18px;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.pay:hover{
+    opacity:0.9;
+}
+
+.razorpay{
+    text-align:center;
+    margin-top:25px;
+}
+
+.razorpay img{
+    width:140px;
+}

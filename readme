@@ -1,0 +1,75 @@
+# Thala 7 E-Commerce Website
+
+## Overview
+
+This project is a simple front-end e-commerce website developed using HTML and CSS. The website is inspired by the SEVEN by MS Dhoni shoe brand and demonstrates the basic workflow of an online shopping platform.
+
+## Features
+
+### Landing Page
+
+* Navigation bar with search functionality
+* Hero section with product image
+* Product promotion section
+* Shop Now button
+
+### Product Display Page
+
+* Product image showcase
+* Product description
+* Price section
+* Quantity selector
+* Add to Cart button
+* Product image gallery
+
+### Shopping Cart Page
+
+* Shopping cart table
+* Quantity controls
+* Remove item option
+* Coupon code section
+* Order summary
+* Razorpay branding
+* Continue Shopping option
+
+### Checkout / Payment Page
+
+* Payment method selection
+* Email input field
+* Card details form
+* Country and ZIP code fields
+* Coupon code application
+* Order summary
+* Razorpay payment section
+
+## What I Learned
+
+Through this project, I learned:
+
+* HTML page structure and semantic elements
+* Creating navigation bars
+* Working with forms and input fields
+* Using tables in HTML
+* Linking multiple web pages together
+* CSS styling and layouts
+* CSS Grid and Flexbox
+* Styling buttons, forms, and images
+* Building responsive user interfaces
+* Designing an e-commerce website layout
+* Creating a multi-page website
+
+## Technologies Used
+
+* HTML5
+* CSS3
+
+## How to Run
+
+1. Download all project files.
+2. Place the HTML, CSS, and image files in the same project folder.
+3. Open `index.html` in any web browser.
+4. Use the navigation links to explore different pages of the website.
+
+## Author
+
+Priyanshu Biswal
